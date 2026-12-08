@@ -1,0 +1,4 @@
+pandas
+openpyxl
+pycountry
+pycountry-convert

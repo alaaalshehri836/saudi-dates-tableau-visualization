@@ -1,0 +1,9 @@
+data/interim/
+__pycache__/
+*.pyc
+*.pkl
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+.ipynb_checkpoints/
